@@ -1,0 +1,19 @@
+{
+  "format": "gguf-catalog-v1",
+  "models": [
+    {
+      "name": "qwen2.5-coder-0.5b-instruct-q4_k_m",
+      "manifest": "qwen2.5-coder-0.5b-instruct-q4_k_m/MANIFEST.json",
+      "source_bytes": 491400064,
+      "stored_bytes": 477603746,
+      "source_sha256": "1d9614638d18024d0fbb36575a15f1302a3adf044df10345688ec4f6e1c4ff32"
+    },
+    {
+      "name": "qwen2.5-0.5b-instruct-q5_k_m",
+      "manifest": "qwen2.5-0.5b-instruct-q5_k_m/MANIFEST.json",
+      "source_bytes": 522186592,
+      "stored_bytes": 507141442,
+      "source_sha256": "041474553fcabfc2a2d67903f9d2c2e50bd92528e670da4f33b5d0ce6e59fd55"
+    }
+  ]
+}
